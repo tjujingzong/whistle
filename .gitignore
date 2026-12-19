@@ -1,0 +1,14 @@
+# Qoder Sites 部署描述符（由平台生成，含内部 ID）
+*.qoder.site
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# 依赖与构建缓存
+node_modules/
+__pycache__/
+*.log
